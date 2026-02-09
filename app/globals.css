@@ -24,3 +24,17 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+.box-body {
+ background: teal;
+  color: rgb(241, 19, 19);
+  padding: 20px; 
+
+}
+.navbar {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background-color: var(--background);
+  justify-content: center;
+  justify-items: center;
+} 
